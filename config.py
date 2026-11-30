@@ -5,7 +5,10 @@ import os
 
 TOKEN = os.environ["BOT_TOKEN"]
 
-CHANNEL_ID = -1001234567890
+CHANNEL_ID = int(
+    os.environ["CHANNEL_ID"]
+)
+
 
 # ==========================
 # FUENTES
