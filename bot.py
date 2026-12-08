@@ -87,7 +87,10 @@ async def publicar_estado_inicio():
 
 async def ciclo():
 
-    await publicar_estado_inicio()
+    try:
+        await publicar_estado_inicio()
+    except Exception as e:
+        print(f"Error enviando mensaje inicial: {e}")
 
     while True:
 
